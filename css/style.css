@@ -219,6 +219,16 @@ button { color: inherit; }
 .resume-bullets { display: grid; gap: 5px; margin: 0 0 14px; padding-left: 18px; color: #555963; font-size: .77rem; }
 .resume-project .tag-list { gap: 6px; }
 .resume-project .tag { border-color: var(--line); color: #555963; font-size: .62rem; }
+.certificate-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.certificate-card { min-width: 0; overflow: hidden; border: 1px solid var(--line); background: rgba(255,255,255,.55); }
+.certificate-preview { display: flex; aspect-ratio: 16 / 9; align-items: center; justify-content: center; overflow: hidden; background: var(--soft); }
+.certificate-preview img { display: block; width: 100%; height: 100%; object-fit: contain; transition: transform .25s ease; }
+.certificate-preview:hover img { transform: scale(1.035); }
+.certificate-file-type { color: var(--blue); font-size: 2rem; font-weight: 800; letter-spacing: .08em; }
+.certificate-card > div { padding: 12px; }
+.certificate-card h3 { margin: 0 0 6px; font-size: .82rem; }
+.certificate-card p { margin: 0 0 6px; color: var(--muted); font-size: .7rem; }
+.certificate-link { color: var(--blue); font-size: .72rem; font-weight: 700; }
 .achievements-row { display: flex; gap: 50px; }
 .achievements-row div { display: grid; gap: 3px; }
 .achievements-row strong { color: var(--blue); font-size: 1.45rem; letter-spacing: -.05em; }
@@ -349,6 +359,7 @@ body { animation: page-enter 350ms ease both; }
   .resume-section-content th, .resume-section-content td { padding: 9px 7px; font-size: .68rem; }
   .resume-section-content thead th { font-size: .55rem; }
   .resume-section-content tbody th { width: 38%; }
+  .certificate-grid { grid-template-columns: 1fr; }
   .bio-section { padding-block: 54px 72px; }
   .bio-layout { grid-template-columns: 1fr; gap: 25px; }
   .bio-main { padding: 22px 18px; }
@@ -401,6 +412,12 @@ body { animation: page-enter 350ms ease both; }
   .resume-section-content thead th { font-size: 6.5pt; }
   .resume-project { padding: 9px; border-color: #aaa; background: transparent; }
   .resume-project .tag { padding: 3px 6px; border-color: #aaa; color: #111; }
+  .certificate-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px; }
+  .certificate-card { break-inside: avoid; background: transparent; }
+  .certificate-preview { display: none; }
+  .certificate-card > div { padding: 6px; }
+  .certificate-card h3 { font-size: 8pt; }
+  .certificate-card p, .certificate-link { color: #111; font-size: 7pt; }
   .resume-declaration { margin-top: 12px; padding: 10px; background: #f3f3f3; }
   .resume-declaration > p:not(.eyebrow) { color: #111; font-size: 8pt; }
   .resume-page [data-reveal] { opacity: 1 !important; transform: none !important; }
